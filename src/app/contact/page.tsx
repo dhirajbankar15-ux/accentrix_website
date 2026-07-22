@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import { Phone, Mail, Building2, User, Briefcase, Zap, Menu, X, Linkedin, Instagram } from "lucide-react";
+import { Phone, Mail, Building2, User, Briefcase, Zap, Menu, X, Link, Camera } from "lucide-react";
 
 const clientTypes = [
   { id: "enterprise", name: "Enterprise", icon: Building2, desc: "Large-scale organizations" },
@@ -87,7 +87,7 @@ export default function ContactPage() {
       </AnimatePresence>
 
       {/* Contact Section */}
-      <section className="relative pt-32 pb-20 px-6">
+      <section className="relative pt-32 pb-20 px-4 sm:px-6">
         <div className="max-w-4xl mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -95,10 +95,10 @@ export default function ContactPage() {
             transition={{ duration: 0.6 }}
             className="text-center mb-12"
           >
-            <h1 className="text-5xl md:text-6xl font-black tracking-tighter uppercase mb-4">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter uppercase mb-4">
               Request Callback
             </h1>
-            <p className="text-zinc-400 text-sm font-light">
+            <p className="text-zinc-400 text-xs sm:text-sm font-light">
               Select your client type and we'll get back to you within 24 hours
             </p>
           </motion.div>
@@ -117,15 +117,15 @@ export default function ContactPage() {
                   <button
                     key={type.id}
                     onClick={() => setSelectedClient(type.id)}
-                    className={`p-4 rounded-xl border transition-all duration-300 ${
+                    className={`p-3 sm:p-4 rounded-xl border transition-all duration-300 ${
                       selectedClient === type.id
                         ? "border-[#00e5bc] bg-[#00e5bc]/10"
                         : "border-white/10 bg-black/40 hover:border-white/20"
                     }`}
                   >
-                    <Icon size={24} className={`mx-auto mb-2 ${selectedClient === type.id ? "text-[#00e5bc]" : "text-zinc-500"}`} />
-                    <div className="text-xs font-bold uppercase tracking-wider mb-1">{type.name}</div>
-                    <div className="text-[10px] text-zinc-500">{type.desc}</div>
+                    <Icon size={20} className={`mx-auto mb-2 ${selectedClient === type.id ? "text-[#00e5bc]" : "text-zinc-500"}`} />
+                    <div className="text-[10px] sm:text-xs font-bold uppercase tracking-wider mb-1">{type.name}</div>
+                    <div className="text-[9px] sm:text-[10px] text-zinc-500">{type.desc}</div>
                   </button>
                 );
               })}
@@ -214,33 +214,33 @@ export default function ContactPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-12 pt-12 border-t border-white/10 grid md:grid-cols-5 gap-8 text-center"
+            className="mt-12 pt-12 border-t border-white/10 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 sm:gap-6 md:gap-8 text-center"
           >
             <div className="space-y-2">
-              <Phone className="mx-auto text-[#00e5bc]" size={24} />
-              <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Phone</div>
-              <div className="text-sm font-bold">020-45302529</div>
+              <Phone className="mx-auto text-[#00e5bc]" size={20} />
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-zinc-500">Phone</div>
+              <div className="text-xs sm:text-sm font-bold">020-45302529</div>
             </div>
             <div className="space-y-2">
-              <Mail className="mx-auto text-[#00e5bc]" size={24} />
-              <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Email</div>
-              <div className="text-sm font-bold">info@accentrixai.com</div>
+              <Mail className="mx-auto text-[#00e5bc]" size={20} />
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-zinc-500">Email</div>
+              <div className="text-xs sm:text-sm font-bold break-all">info@accentrixai.com</div>
             </div>
             <div className="space-y-2">
-              <Building2 className="mx-auto text-[#00e5bc]" size={24} />
-              <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Location</div>
-              <div className="text-sm font-bold">A-6070 H wing solitaire business hub vimannagar pune 411014</div>
+              <Building2 className="mx-auto text-[#00e5bc]" size={20} />
+              <div className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-zinc-500">Location</div>
+              <div className="text-[10px] sm:text-sm font-bold leading-tight">A-6070 H wing<br />solitaire business hub<br />vimannagar pune 411014</div>
             </div>
             <div className="space-y-2">
               <a href="https://www.linkedin.com/company/accentrix-ai/" target="_blank" rel="noopener noreferrer" className="block">
-                <Linkedin className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={24} />
-                <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">LinkedIn</div>
+                <Link className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={20} />
+                <div className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">LinkedIn</div>
               </a>
             </div>
             <div className="space-y-2">
               <a href="https://www.instagram.com/accentrixai?igsh=MXUzcGFtY3N5b3hieg==" target="_blank" rel="noopener noreferrer" className="block">
-                <Instagram className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={24} />
-                <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Instagram</div>
+                <Camera className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={20} />
+                <div className="text-[10px] sm:text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Instagram</div>
               </a>
             </div>
           </motion.div>
