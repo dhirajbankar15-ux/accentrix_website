@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
-import { Phone, Mail, Building2, User, Briefcase, Zap, Menu, X } from "lucide-react";
+import { Phone, Mail, Building2, User, Briefcase, Zap, Menu, X, Linkedin, Instagram } from "lucide-react";
 
 const clientTypes = [
   { id: "enterprise", name: "Enterprise", icon: Building2, desc: "Large-scale organizations" },
@@ -214,7 +214,7 @@ export default function ContactPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
-            className="mt-12 pt-12 border-t border-white/10 grid md:grid-cols-3 gap-8 text-center"
+            className="mt-12 pt-12 border-t border-white/10 grid md:grid-cols-5 gap-8 text-center"
           >
             <div className="space-y-2">
               <Phone className="mx-auto text-[#00e5bc]" size={24} />
@@ -230,6 +230,18 @@ export default function ContactPage() {
               <Building2 className="mx-auto text-[#00e5bc]" size={24} />
               <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Location</div>
               <div className="text-sm font-bold">A-6070 H wing solitaire business hub vimannagar pune 411014</div>
+            </div>
+            <div className="space-y-2">
+              <a href="https://www.linkedin.com/company/accentrix-ai/" target="_blank" rel="noopener noreferrer" className="block">
+                <Linkedin className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={24} />
+                <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">LinkedIn</div>
+              </a>
+            </div>
+            <div className="space-y-2">
+              <a href="https://www.instagram.com/accentrixai?igsh=MXUzcGFtY3N5b3hieg==" target="_blank" rel="noopener noreferrer" className="block">
+                <Instagram className="mx-auto text-[#00e5bc] hover:text-[#00d4a8] transition-colors" size={24} />
+                <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 mt-2">Instagram</div>
+              </a>
             </div>
           </motion.div>
         </div>
