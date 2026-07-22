@@ -219,7 +219,7 @@ export default function ContactPage() {
             <div className="space-y-2">
               <Phone className="mx-auto text-[#00e5bc]" size={24} />
               <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Phone</div>
-              <div className="text-sm font-bold">+1 (555) 123-4567</div>
+              <div className="text-sm font-bold">020-45302529</div>
             </div>
             <div className="space-y-2">
               <Mail className="mx-auto text-[#00e5bc]" size={24} />
@@ -229,7 +229,7 @@ export default function ContactPage() {
             <div className="space-y-2">
               <Building2 className="mx-auto text-[#00e5bc]" size={24} />
               <div className="text-xs font-mono uppercase tracking-widest text-zinc-500">Location</div>
-              <div className="text-sm font-bold">San Francisco, CA</div>
+              <div className="text-sm font-bold">A-6070 H wing solitaire business hub vimannagar pune 411014</div>
             </div>
           </motion.div>
         </div>
